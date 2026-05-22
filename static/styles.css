@@ -1,0 +1,37 @@
+:root{
+  --panel-width: 340px;
+  --accent: #0d6efd;
+}
+
+html,body,#map{height:100%;margin:0;padding:0}
+
+.app-container{display:flex; height:100vh; width:100%;}
+
+.map-panel{flex:1;}
+
+.control-panel{
+  width:var(--panel-width);
+  background:white;
+  padding:16px;
+  box-sizing:border-box;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.panel-header{border-bottom:1px solid #f0f0f0; padding-bottom:8px}
+.panel-body{flex:1; overflow:auto}
+.panel-footer{border-top:1px solid #f0f0f0; padding-top:8px; text-align:center}
+
+#pointsList{max-height:220px; overflow:auto}
+
+/* Responsive */
+@media (max-width: 900px){
+  .control-panel{position:absolute; right:10px; top:10px; z-index:4000; width:300px}
+}
+
+/* Buttons */
+.btn{font-size:0.9rem}
+
+/* map tweaks */
+.leaflet-container{background:#eef6ff}
